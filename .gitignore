@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pyc
+diabetes_clean.csv
+cleaning_log.csv
+eda/
+model_results/
+results/
+results_quick/
