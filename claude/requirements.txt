@@ -1,0 +1,14 @@
+# Python 3.12
+# --- versions read from the environment where both scripts were run/tested ---
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+# --- NOT verified: these three could not be installed where I tested (no network). ---
+# --- Best-guess pins; if pip cannot resolve them together with the pins above, ---
+# --- install the newest xgboost/optuna/shap that pip offers, then run `pip freeze`. ---
+xgboost==3.0.2
+optuna==4.4.0
+shap==0.48.0
